@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Network Response Recorder",
+  "version": "1.0",
+  "description": "記錄並匯出網路 request 的 response body（支援 JSON 與關鍵字過濾）",
+  "permissions": [
+    "debugger",
+    "activeTab",
+    "downloads",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Network Response Recorder"
+  }
+}

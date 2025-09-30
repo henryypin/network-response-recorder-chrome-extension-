@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>Network Response Recorder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>網路 Response 記錄器</h2>
+  <div>
+    <label for="urlFilter">URL過濾關鍵字：</label>
+    <input type="text" id="urlFilter" placeholder="例如：youtube">
+  </div>
+  <button id="recordBtn">開始記錄</button>
+  <button id="exportBtn" disabled>匯出所有JSON</button>
+  <button id="clearBtn">清除記錄</button>
+  <p id="status">尚未記錄</p>
+  <script src="popup.js"></script>
+</body>
+</html>
